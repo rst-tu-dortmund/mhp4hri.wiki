@@ -24,7 +24,7 @@ At the end of this page we provide information about our systems and possible li
 ______________________________
 Alternative: Instead of running step [1.](#step1) and step [2.](#step2) you can directly build the docker file from our GitHub:
 ~~~
-docker build -t mhp https://github.com/Renzo9710/mhp_review.git#melodic-devel:docker
+docker build -t mhp https://github.com/rst-tu-dortmund/mhp4hri.git#melodic-devel:docker
 ~~~
 ____________________
 
@@ -314,7 +314,7 @@ This installation is recommended if you want to install different linear solvers
     2. Clone the repository into the src folder:
         ~~~
         cd ~/mhp_ws/src
-        git clone https://github.com/Renzo9710/mhp_review.git
+        git clone https://github.com/rst-tu-dortmund/mhp4hri.git
         ~~~
     3. Install dependencies:
         ~~~
