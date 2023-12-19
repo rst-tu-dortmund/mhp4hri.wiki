@@ -24,7 +24,7 @@ At the end of this page we provide information about our systems and possible li
 ______________________________
 Alternative: Instead of running step [1.](#step1) and step [2.](#step2) you can directly build the docker file from our GitHub:
 ~~~
-docker build -t mhp https://github.com/rst-tu-dortmund/mhp4hri.git#melodic-devel:docker
+docker build -t mhp https://github.com/rst-tu-dortmund/mhp4hri.git#melodic-devel-github:docker
 ~~~
 ____________________
 
