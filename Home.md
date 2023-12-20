@@ -15,8 +15,7 @@ Heiko Renz, Maximilian Krämer, and Torsten Bertram. 2024. Moving Horizon Planni
 
 
 ## Acknowledgements
-Note that a few notes of thanks to some persons will follow here for a final version. 
-
-
 The authors gratefully acknowledge the financial support of the German Research Foundation (DFG, Project number: 497071854)
+
+Furthermore, we gratefully acknowledge the previous work of Christoph Rösmann and Nabil Miri's help while testing this repository.
 
